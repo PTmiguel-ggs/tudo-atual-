@@ -1,0 +1,1055 @@
+[
+  {
+    "nome": "Cavaleiro",
+    "elixir": 3,
+    "raridade": "Comum",
+    "arena": 0,
+    "descrição": "Um lutador corpo a corpo resistente com um bigode glorioso. Um verdadeiro cavalheiro que serve como um tanque para suas tropas.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Cavaleiro",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/knight.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/knight-ev1.png",
+    "heroi": {
+      "imagem": "https://preview.redd.it/hero-knight-easter-egg-was-in-the-game-all-this-time-v0-z00xg24a385g1.jpg?width=640&crop=smart&auto=webp&s=a3a96337f898a8bf23a4229f5dcdac8155e8bdd6",
+      "descricao": "Habilidade: Triumphant Taunt — atrai inimigos e recebe um escudo temporário."
+    }
+  },
+  {
+    "nome": "Arqueiras",
+    "elixir": 3,
+    "raridade": "Comum",
+    "arena": 0,
+    "descrição": "Um par de atacantes à distância com um visual descolado. Elas atiram flechas de longe e são ótimas para dar suporte a tropas com mais vida.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Arqueiras",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/archers.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/archers-ev1.png"
+  },
+  {
+    "nome": "Goblins",  
+    "elixir": 2,
+    "raridade": "Comum",
+    "arena": 1,
+    "descrição": "Três Goblins rápidos e baratos que atacam alvos terrestres. Eles são frágeis, mas causam muito dano se chegarem ao alvo.",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Goblins",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/goblins.png"
+  },
+  {
+    "nome": "Gigante",
+    "elixir": 5,
+    "raridade": "Rara",
+    "arena": 0,
+    "descrição": "Lento, mas resistente, o Gigante foca em construções. Ele absorve muito dano, abrindo caminho para suas outras tropas.",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Gigante",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/giant.png",
+    "heroi": {
+      "imagem": "https://cdns3.royaleapi.com/cdn-cgi/image/w=1080,h=1440,format=auto/static/img/blog/2025-12-season-78/hero-giant/v1-34a569b2/hero-giant-a-288-10.jpg",
+      "descricao": "Habilidade: Heroic Hurl — arremessa uma tropa inimiga para a outra lane, causando dano e atordoamento."
+    }
+  },
+  {
+    "nome": "P.E.K.K.A",
+    "elixir": 7,
+    "raridade": "Épica",
+    "arena": 4,
+    "descrição": "Uma lutadora corpo a corpo com armadura pesada. Lenta, mas com um golpe devastador. Borboletas a distraem facilmente.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/P.E.K.K.A.",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/pekka.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/pekka-ev1.png"
+  },
+  {
+    "nome": "Mini P.E.K.K.A",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 0,
+    "descrição": "A versão em miniatura da P.E.K.K.A. Mais rápida, mas menos resistente. Adora panquecas e causa um dano surpreendente.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Mini_P.E.K.K.A.",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/mini-pekka.png",
+    "evolucao": false,
+    "heroi": {
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9yHC91q_yVCDvWCF97PG8-pSBcgGRTuJrug&s",
+      "descricao": "Habilidade: Breakfast Boost — ganha níveis temporários quando ativado."
+    }
+  },
+  {
+    "nome": "Mosqueteira",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 0,
+    "descrição": "Uma excelente atacante à distância que não erra o alvo. Ótima para abater tropas aéreas e terrestres de um lugar seguro.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Mosqueteira",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/musketeer.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/musketeer-ev1.png",
+    "heroi": {
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2tvM8vQPubIOj3yM8udv9p8kCFAGIOreOng&s",
+      "descricao": "Habilidade: Trusty Turret — ao entrar em campo, implanta uma torre automática de dano em área."
+    }
+  },
+  {
+    "nome": "Príncipe",
+    "elixir": 5,
+    "raridade": "Épica",
+    "arena": 0,
+    "descrição": "Um cavaleiro montado em um pônei que ganha velocidade e causa dano em dobro em sua investida. Ótimo para destruir torres.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Pr%C3%ADncipe",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/prince.png"
+  },
+  {
+    "nome": "Bebê Dragão",
+    "elixir": 4,
+    "raridade": "Épica",
+    "arena": 0,
+    "descrição": "Uma tropa voadora que causa dano em área. Perfeito para lidar com hordas de tropas fracas como Goblins e Servos.",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Beb%C3%AA_Drag%C3%A3o",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/baby-dragon.png"
+  },
+  {
+    "nome": "Exército de Esqueletos",
+    "elixir": 3,
+    "raridade": "Épica",
+    "arena": 0,
+    "descrição": "Invoca um monte de esqueletos frágeis. Ótimos para cercar e destruir tropas terrestres com alto dano e vida, como Gigantes e Príncipes.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Ex%C3%A9rcito_de_Esqueletos",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/skeleton-army.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/skeleton-army-ev1.png"
+  },
+  {
+    "nome": "Bruxa",
+    "elixir": 5,
+    "raridade": "Épica",
+    "arena": 0,
+    "descrição": "Invoca esqueletos e ataca alvos aéreos e terrestres com dano em área. Uma tropa de suporte muito versátil.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Bruxa",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/witch.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/witch-ev1.png"
+  },
+  {
+    "nome": "Flechas",
+    "elixir": 3,
+    "raridade": "Comum",
+    "arena": 0,
+    "descrição": "As Flechas chovem sobre uma grande área, causando dano a tudo o que atingem. Ótimas para lidar com hordas de tropas fracas.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Flechas",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/arrows.png"
+  },
+  {
+    "nome": "Bola de Fogo",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 0,
+    "descrição": "Uma bola de fogo que incinera uma pequena área. Causa dano e empurra tropas de tamanho médio. Ótima para finalizar torres ou eliminar tropas de suporte.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Bola_de_Fogo",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/fireball.png"
+  },
+  {
+    "nome": "Goblins Lanceiros",
+    "elixir": 2,
+    "raridade": "Comum",
+    "arena": 1,
+    "descrição": "Três Goblins com lanças que atacam alvos aéreos e terrestres. Baratos e versáteis para suporte.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Goblins_Lanceiros",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/spear-goblins.png"
+  },
+  {
+    "nome": "Cabana de Goblins",
+    "elixir": 5,
+    "raridade": "Rara",
+    "arena": 1,
+    "descrição": "Uma construção que gera Goblins Lanceiros periodicamente. Ótima para manter pressão constante na arena.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Cabana_de_Goblins",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/goblin-hut.png"
+  },
+  {
+    "nome": "Valquíria",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 2,
+    "descrição": "Uma lutadora corpo a corpo com um machado giratório que causa dano em área ao seu redor. Excelente contra hordas terrestres.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Valqu%C3%ADria",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/valkyrie.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/valkyrie-ev1.png"
+  },
+  {
+    "nome": "Relâmpago",
+    "elixir": 6,
+    "raridade": "Épica",
+    "arena": 4,
+    "descrição": "Um feitiço que atinge até três inimigos com mais pontos de vida na área-alvo, causando dano e atordoando-os.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Rel%C3%A2mpago",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/lightning.png"
+  },
+  {
+    "nome": "Goblins com Dardo",
+    "elixir": 3,
+    "raridade": "Rara",
+    "arena": 9,
+    "descrição": "Corre muito, atira longe e masca chiclete. Como ele consegue fazer tudo isso com uma zarabatana na boca? Ninguém sabe.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Goblin_com_Dardo",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/dart-goblin.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/dart-goblin-ev1.png"
+  },
+  {
+    "nome": "Balão",
+    "elixir": 5,
+    "raridade": "Épica",
+    "arena": 2,
+    "descrição": "Um esqueleto em um balão de ar quente que foca em construções e solta uma bomba ao ser destruído. Alto risco, alta recompensa.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Bal%C3%A3o",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/balloon.png"
+  },
+  {
+    "nome": "Bombardeiro",
+    "elixir": 2,
+    "raridade": "Comum",
+    "arena": 2,
+    "descrição": "Um pequeno esqueleto que lança bombas, causando dano em área a tropas terrestres. Frágil, mas com grande potencial de dano.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Bombardeiro",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/bomber.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/bomber-ev1.png"
+  },
+  {
+    "nome": "Esqueleto Gigante",
+    "elixir": 6,
+    "raridade": "Épica",
+    "arena": 2,
+    "descrição": "Ele carrega uma bomba gigante que explode após sua morte, causando dano massivo em área. Ótimo para limpar o caminho.",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Esqueleto_Gigante",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/giant-skeleton.png"
+  },
+  {
+    "nome": "Bárbaros",
+    "elixir": 5,
+    "raridade": "Comum",
+    "arena": 3,
+    "descrição": "Um quarteto de lutadores corpo a corpo com espadas e muita raiva. Versáteis tanto na defesa quanto no ataque.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/B%C3%A1rbaros",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/barbarians.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/barbarians-ev1.png"
+  },
+  {
+    "nome": "Cabana de Bárbaros",
+    "elixir": 6,
+    "raridade": "Rara",
+    "arena": 3,
+    "descrição": "Construção que gera Bárbaros em ondas. Cria uma pressão lenta e constante no campo de batalha.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Cabana_de_B%C3%A1rbaros",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/barbarian-hut.png"
+  },
+  {
+    "nome": "Foguete",
+    "elixir": 6,
+    "raridade": "Rara",
+    "arena": 3,
+    "descrição": "Causa um dano imenso em uma pequena área. 'Adeus, torre!' é o que você vai dizer ao usá-lo para finalizar uma partida.",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Foguete",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/rocket.png"
+  },
+  {
+    "nome": "X-Besta",
+    "elixir": 6,
+    "raridade": "Épica",
+    "arena": 3,
+    "descrição": "Uma construção de cerco que atira rapidamente em alvos terrestres de uma distância segura. Requer proteção para ser eficaz.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/X-Besta",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/x-bow.png"
+  },
+  {
+    "nome": "Corredor",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 5,
+    "descrição": "Um homem rápido montado em um porco que ataca construções com seu martelo. Grita 'Hog Rider!' ao ser posicionado.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Corredor",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/hog-rider.png"
+  },
+  {
+    "nome": "Servos",
+    "elixir": 3,
+    "raridade": "Comum",
+    "arena": 2,
+    "descrição": "Três atacantes voadores rápidos e frágeis. Ótimos para suporte aéreo e para causar dano extra.",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Servos",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/minions.png"
+  },
+  {
+    "nome": "Horda de Servos",
+    "elixir": 5,
+    "raridade": "Comum",
+    "arena": 4,
+    "descrição": "Um grupo de seis Servos. Causa um dano aéreo massivo, mas é extremamente vulnerável a feitiços de dano em área como Flechas.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Horda_de_Servos",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/minion-horde.png"
+  },
+  {
+    "nome": "Mago",
+    "elixir": 5,
+    "raridade": "Rara",
+    "arena": 5,
+    "descrição": "O homem mais incrível que já pisou na arena. Ele lança bolas de fogo e causa dano em área, sendo eficaz contra hordas.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Mago",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/wizard.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/wizard-ev1.png"
+  },
+  {
+    "nome": "Torre de Bombas",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 2,
+    "descrição": "Uma construção defensiva que lança bombas em tropas terrestres, causando dano em área. Excelente contra hordas.",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Torre_de_Bombas",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/bomb-tower.png"
+  },
+  {
+    "nome": "Lápide",
+    "elixir": 3,
+    "raridade": "Rara",
+    "arena": 2,
+    "descrição": "Uma construção que gera esqueletos. Ao ser destruída, libera mais alguns. Ótima para distrair tropas de alvo único.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/L%C3%A1pide",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/tombstone.png"
+  },
+  {
+    "nome": "Fornalha",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 5,
+    "descrição": "Gera dois Espíritos de Fogo por vez. Ótima para dar suporte e causar dano em área constante.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Fornalha",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/furnace.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/furnace-ev1.png"
+  },
+  {
+    "nome": "Canhão",
+    "elixir": 3,
+    "raridade": "Comum",
+    "arena": 3,
+    "descrição": "Uma construção defensiva barata que ataca tropas terrestres. Boa para distrair e eliminar ameaças de médio porte.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Canh%C3%A3o",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/cannon.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/cannon-ev1.png"
+  },
+  {
+    "nome": "Morteiro",
+    "elixir": 4,
+    "raridade": "Comum",
+    "arena": 6,
+    "descrição": "Construção de cerco que lança projéteis explosivos a longa distância, causando dano em área. Possui um ponto cego.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Morteiro",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/mortar.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/mortar-ev1.png"
+  },
+  {
+    "nome": "Tesla",
+    "elixir": 4,
+    "raridade": "Comum",
+    "arena": 4,
+    "descrição": "Construção defensiva que se esconde no subsolo. Ataca alvos aéreos e terrestres com alta velocidade de ataque.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Tesla",
+    "evolucao": true,
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/tesla.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/tesla-ev1.png"
+  },
+  {
+    "nome": "Bárbaros de Elite",
+    "elixir": 6,
+    "raridade": "Comum",
+    "arena": 10,
+    "descrição": "Dois Bárbaros mais fortes, rápidos e com capacetes estilosos. Correm muito rápido e causam um dano considerável.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/B%C3%A1rbaros_de_Elite",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/elite-barbarians.png"
+  },
+  {
+    "nome": "Gigante Real",
+    "elixir": 6,
+    "raridade": "Comum",
+    "arena": 7,
+    "descrição": "Um Gigante com um canhão. Ataca construções de uma distância segura, fora do alcance da maioria das defesas.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Gigante_Real",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/royal-giant.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/royal-giant-ev1.png"
+  },
+  {
+    "nome": "Três Mosqueteiras",
+    "elixir": 9,
+    "raridade": "Rara",
+    "arena": 7,
+    "descrição": "Trio de Mosqueteiras com um poder de fogo devastador. Alto custo, mas pode acabar com uma torre em segundos se não for combatido.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Tr%C3%AAs_Mosqueteiras",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/three-musketeers.png"
+  },
+  {
+    "nome": "Príncipe das Trevas",
+    "elixir": 4,
+    "raridade": "Épica",
+    "arena": 7,
+    "descrição": "Possui um escudo que precisa ser quebrado antes de receber dano. Sua investida causa dano em área.",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/dark-prince.png",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Pr%C3%ADncipe_das_Trevas"
+  },
+  {
+    "nome": "Guarda",
+    "elixir": 3,
+    "raridade": "Épica",
+    "arena": 7,
+    "descrição": "Trio de esqueletos com escudos. Assim como o Príncipe das Trevas, seus escudos precisam ser destruídos primeiro.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Guardas",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/guards.png"
+  },
+  {
+    "nome": "Golem",
+    "elixir": 8,
+    "raridade": "Épica",
+    "arena": 6,
+    "descrição": "O tanque supremo. Lento e com muita vida, foca em construções. Ao ser destruído, divide-se em dois Golemitas e causa dano em área.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Golem",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/golem.png"
+  },
+  {
+    "nome": "Golem de Gelo",
+    "elixir": 2,
+    "raridade": "Rara",
+    "arena": 8,
+    "descrição": "Um mini-tanque barato que foca em construções. Ao ser destruído, causa dano e lentidão a inimigos próximos.",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/ice-golem.png",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Golem_de_Gelo"
+  },
+  {
+    "nome": "Espírito de Gelo",
+    "elixir": 1,
+    "raridade": "Comum",
+    "arena": 8,
+    "descrição": "Salta nos inimigos e os congela por um curto período. Ótimo para resetar investidas e dar tempo para suas tropas.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Esp%C3%ADrito_de_Gelo",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/ice-spirit.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/ice-spirit-ev1.png"
+  },
+  {
+    "nome": "Esqueletos",
+    "elixir": 1,
+    "raridade": "Comum",
+    "arena": 2,
+    "descrição": "Um trio de esqueletos de ossos frágeis. Ótimos para distrair e causar dano por um custo muito baixo.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Esqueletos",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/skeletons.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/skeletons-ev1.png"
+  },
+  {
+    "nome": "Espírito Elétrico",
+    "elixir": 1,
+    "raridade": "Comum",
+    "arena": 11,
+    "descrição": "Salta nos inimigos e se divide para atingir até 9 alvos, atordoando-os brevemente. Um choque em cadeia!",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Esp%C3%ADrito_El%C3%A9trico",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/electro-spirit.png"
+  },
+  {
+    "nome": "Espíritos de Fogo",
+    "elixir": 1,
+    "raridade": "Comum",
+    "arena": 5,
+    "descrição": "Um trio de kamikazes de fogo que saltam e causam dano em área. Eficazes contra hordas.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Esp%C3%ADritos_de_Fogo",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/fire-spirits.png"
+  },
+  {
+    "nome": "Choque",
+    "elixir": 2,
+    "raridade": "Comum",
+    "arena": 5,
+    "descrição": "Um feitiço que causa dano e atordoa tropas e construções em uma pequena área. Perfeito para resetar investidas e eliminar tropas fracas.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Choque",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/zap.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/zap-ev1.png"
+  },
+  {
+    "nome": "Mineiro",
+    "elixir": 3,
+    "raridade": "Lendária",
+    "arena": 11,
+    "descrição": "Pode ser posicionado em qualquer lugar da arena. Não causa muito dano às torres, mas é ótimo para eliminar tropas de suporte.",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/miner.png",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Mineiro"
+  },
+  {
+    "nome": "Sparky",
+    "elixir": 6,
+    "raridade": "Lendária",
+    "arena": 11,
+    "descrição": "Carrega um tiro devastador que causa dano em área massivo. Se conseguir atirar na torre, o estrago é enorme.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Sparky",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/sparky.png"
+  },
+  {
+    "nome": "Lava Hound",
+    "elixir": 7,
+    "raridade": "Lendária",
+    "arena": 11,
+    "descrição": "Um tanque voador que foca em construções. Ao ser destruído, libera vários Lava Pups, pequenas unidades voadoras.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Lava_Hound",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/lava-hound.png"
+  },
+  {
+    "nome": "Mago de Gelo",
+    "elixir": 3,
+    "raridade": "Lendária",
+    "arena": 11,
+    "descrição": "Ataca inimigos com gelo, causando dano e reduzindo a velocidade de movimento e ataque deles. Excelente na defesa.",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/ice-wizard.png",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Mago_de_Gelo"
+  },
+  {
+    "nome": "Mago Elétrico",
+    "elixir": 4,
+    "raridade": "Lendária",
+    "arena": 11,
+    "descrição": "Aparece com um ZAP, atordoando inimigos próximos. Ataca dois alvos ao mesmo tempo e atordoa a cada golpe.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Mago_El%C3%A9trico",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/electro-wizard.png"
+  },
+  {
+    "nome": "Dragão Infernal",
+    "elixir": 4,
+    "raridade": "Lendária",
+    "arena": 11,
+    "descrição": "Um dragão com um capacete que dispara um raio de fogo contínuo. O dano aumenta com o tempo, derretendo tanques e torres.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Drag%C3%A3o_Infernal",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/inferno-dragon.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/inferno-dragon-ev1.png"
+  },
+  {
+    "nome": "O Tronco",
+    "elixir": 2,
+    "raridade": "Lendária",
+    "arena": 11,
+    "descrição": "Um feitiço que rola pela arena, empurrando e causando dano a todas as tropas terrestres em seu caminho.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/O_Tronco",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/the-log.png"
+  },
+  {
+    "nome": "Cemitério",
+    "elixir": 5,
+    "raridade": "Lendária",
+    "arena": 12,
+    "descrição": "Feitiço que invoca esqueletos em qualquer lugar da arena ao longo do tempo. Perfeito para atacar uma torre enquanto ela está distraída.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Cemit%C3%A9rio",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/graveyard.png"
+  },
+  {
+    "nome": "Lenhador",
+    "elixir": 4,
+    "raridade": "Lendária",
+    "arena": 14,
+    "descrição": "Rápido e forte, ele derruba uma garrafa de Fúria ao morrer, acelerando as tropas aliadas próximas.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Lenhador",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/lumberjack.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/lumberjack-ev1.png"
+  },
+  {
+    "nome": "Aríete de Batalha",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 10,
+    "descrição": "Dois Bárbaros carregam um tronco que mira em construções. Se o tronco for destruído, os Bárbaros continuam a lutar.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Ar%C3%ADete_de_Batalha",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/battle-ram.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/battle-ram-ev1.png"
+  },
+  {
+    "nome": "Gangue de Goblins",
+    "elixir": 3,
+    "raridade": "Comum",
+    "arena": 9,
+    "descrição": "Um misto de Goblins e Goblins Lanceiros. Oferece um bom valor pelo custo de elixir.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Gangue_de_Goblins",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/goblin-gang.png"
+  },
+  {
+    "nome": "Carrinho de Canhão",
+    "elixir": 5,
+    "raridade": "Épica",
+    "arena": 10,
+    "descrição": "Um canhão sobre rodas. Quando seu escudo (o carrinho) é destruído, ele se torna uma construção estática.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Carrinho_de_Canh%C3%A3o",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/cannon-cart.png"
+  },
+  {
+    "nome": "Megasservo",
+    "elixir": 3,
+    "raridade": "Rara",
+    "arena": 7,
+    "descrição": "Um Servo com uma armadura pesada. Mais lento, mas mais resistente e com mais dano que um Servo normal.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Megasservo",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/mega-minion.png"
+  },
+  {
+    "nome": "Executor",
+    "elixir": 5,
+    "raridade": "Épica",
+    "arena": 14,
+    "descrição": "Lança seu machado como um bumerangue, atingindo todos os inimigos no caminho de ida e de volta.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Executor",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/executioner.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/executioner-ev1.png"
+  },
+  {
+    "nome": "Bandida",
+    "elixir": 3,
+    "raridade": "Lendária",
+    "arena": 13,
+    "descrição": "Corre em investida contra seus alvos, tornando-se imune a dano durante a corrida. Uma ladra ágil e perigosa.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Bandida",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/bandit.png"
+  },
+  {
+    "nome": "Bruxa Sombria",
+    "elixir": 4,
+    "raridade": "Lendária",
+    "arena": 13,
+    "descrição": "Invoca Morcegos e, ao morrer, libera mais alguns. Ataca corpo a corpo e é uma ameaça constante.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Bruxa_Sombria",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/night-witch.png"
+  },
+  {
+    "nome": "Morcegos",
+    "elixir": 2,
+    "raridade": "Comum",
+    "arena": 8,
+    "descrição": "Um enxame de atacantes voadores frágeis. Ótimos para distrair e causar dano por um baixo custo de elixir.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Morcegos",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/bats.png",
+    "evolucao": true,
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/bats-ev1.png"
+  },
+  {
+    "nome": "Fantasma Real",
+    "elixir": 3,
+    "raridade": "Lendária",
+    "arena": 12,
+    "descrição": "Fica invisível enquanto se move, tornando-se imune a ataques até que ataque. Causa dano em área.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Fantasma_Real",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/royal-ghost.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/royal-ghost-ev1.png"
+  },
+  {
+    "nome": "Pirotécnica",
+    "elixir": 3,
+    "raridade": "Comum",
+    "arena": 12,
+    "descrição": "Dispara um foguete que explode, causando dano em área. Seu recuo a empurra para trás, mantendo-a segura.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Pirot%C3%A9cnica",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/firecracker.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/firecracker-ev1.png"
+  },
+  {
+    "nome": "Arqueiro Mágico",
+    "elixir": 4,
+    "raridade": "Lendária",
+    "arena": 13,
+    "descrição": "Suas flechas perfuram todos os inimigos em linha reta, permitindo que ele atinja alvos atrás de outros.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Arqueiro_M%C3%A1gico",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/magic-archer.png"
+  },
+  {
+    "nome": "Máquina Voadora",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 10,
+    "descrição": "Uma invenção do Construtor. É uma máquina voadora frágil, mas com um bom alcance e dano.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/M%C3%A1quina_Voadora",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/flying-machine.png"
+  },
+  {
+    "nome": "Lançador",
+    "elixir": 5,
+    "raridade": "Épica",
+    "arena": 13,
+    "descrição": "Um grandalhão roxo que lança pedras que rolam, empurrando e causando dano a tropas terrestres.",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/bowler.png",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Lan%C3%A7ador"
+  },
+  {
+    "nome": "Caçador",
+    "elixir": 4,
+    "raridade": "Épica",
+    "arena": 9,
+    "descrição": "Dispara uma saraivada de balas de sua espingarda. Quanto mais perto do alvo, maior o dano.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Ca%C3%A7ador",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/hunter.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/hunter-ev1.png"
+  },
+  {
+    "nome": "Pescador",
+    "elixir": 3,
+    "raridade": "Lendária",
+    "arena": 15,
+    "descrição": "Usa seu anzol para se puxar em direção a construções ou para puxar inimigos para perto dele, atordoando-os.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Pescador",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/fisherman.png"
+  },
+  {
+    "nome": "Domadora de Cordeiro",
+    "elixir": 5,
+    "raridade": "Lendária",
+    "arena": 15,
+    "descrição": "Montada em um cordeiro que salta sobre o rio e ataca construções. Ao morrer, o cordeiro libera a Domadora, que imobiliza inimigos.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Domadora_de_Cordeiro",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/ram-rider.png"
+  },
+  {
+    "nome": "Megacavaleiro",
+    "elixir": 7,
+    "raridade": "Lendária",
+    "arena": 13,
+    "descrição": "Aparece com a força de mil bigodes, causando dano em área ao aterrissar. Salta em direção aos inimigos, esmagando tudo pelo caminho.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Megacavaleiro",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/mega-knight.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/mega-knight-ev1.png"
+  },
+  {
+    "nome": "Terremoto",
+    "elixir": 3,
+    "raridade": "Rara",
+    "arena": 12,
+    "descrição": "Feitiço que causa dano contínuo a tropas terrestres e dano massivo a construções, além de aplicar lentidão.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Terremoto",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/earthquake.png"
+  },
+  {
+    "nome": "Jaula de Goblin",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 12,
+    "descrição": "Uma construção que, ao ser destruída, libera um Goblin Brigão, uma tropa corpo a corpo forte e rápida.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Jaula_de_Goblin",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/goblin-cage.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/goblin-cage-ev1.png"
+  },
+  {
+    "nome": "Gigante Goblin",
+    "elixir": 6,
+    "raridade": "Épica",
+    "arena": 9,
+    "descrição": "Um Gigante que carrega dois Goblins Lanceiros nas costas. Ao ser derrotado, os Goblins continuam a lutar.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Gigante_Goblin",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/goblin-giant.png",
+    "evolucao": true,
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/goblin-giant-ev1.png"
+  },
+  {
+    "nome": "Recrutas Reais",
+    "elixir": 7,
+    "raridade": "Comum",
+    "arena": 7,
+    "descrição": "Um esquadrão de seis soldados com escudos e lanças que se posicionam em toda a largura da arena.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Recrutas_Reais",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/royal-recruits.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/royal-recruits-ev1.png"
+  },
+  {
+    "nome": "Porcos Reais",
+    "elixir": 5,
+    "raridade": "Rara",
+    "arena": 7,
+    "descrição": "Um grupo de quatro porcos rápidos que atacam construções. Podem ser divididos em duas lanes.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Porcos_Reais",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/royal-hogs.png",
+    "evolucao": true,
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/royal-hogs-ev1.png"
+  },
+  {
+    "nome": "Destruidores de Muros",
+    "elixir": 2,
+    "raridade": "Épica",
+    "arena": 12,
+    "descrição": "Um par de esqueletos kamikazes que correm em direção à construção mais próxima para uma explosão gloriosa.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Destruidores_de_Muros",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/wall-breakers.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/wall-breakers-ev1.png"
+  },
+  {
+    "nome": "Dragões Esqueleto",
+    "elixir": 4,
+    "raridade": "Comum",
+    "arena": 12,
+    "descrição": "Um par de dragões esqueléticos voadores que cospem fogo. São como dois Bebês Dragões, mas mais frágeis.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Drag%C3%B5es_Esqueleto",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/skeleton-dragons.png"
+  },
+  {
+    "nome": "Curadora Guerreira",
+    "elixir": 4,
+    "raridade": "Rara",
+    "arena": 15,
+    "descrição": "Uma guerreira que cura a si mesma e as tropas aliadas próximas enquanto ataca. Não cura construções.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Curadora_Guerreira",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/battle-healer.png"
+  },
+  {
+    "nome": "Espírito Curador",
+    "elixir": 1,
+    "raridade": "Rara",
+    "arena": 10,
+    "descrição": "Um espírito saltitante que cura tropas aliadas em uma área ao seu redor quando se sacrifica.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Esp%C3%ADrito_Curador",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/heal-spirit.png"
+  },
+  {
+    "nome": "Golem de Elixir",
+    "elixir": 3,
+    "raridade": "Rara",
+    "arena": 14,
+    "descrição": "Ao ser destruído, divide-se em Golemitas de Elixir e, depois, em Bolhas de Elixir. Quando as bolhas são destruídas, dão elixir ao oponente.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Golem_de_Elixir",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/elixir-golem.png"
+  },
+  {
+    "nome": "Dragão Elétrico",
+    "elixir": 5,
+    "raridade": "Épica",
+    "arena": 11,
+    "descrição": "Dispara um raio que atinge até três alvos, atordoando-os. Um verdadeiro choque de sistema para as tropas inimigas.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Drag%C3%A3o_El%C3%A9trico",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/electro-dragon.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/electro-dragon-ev1.png"
+  },
+  {
+    "nome": "Rei Esqueleto",
+    "elixir": 4,
+    "raridade": "Campeão",
+    "arena": 16,
+    "descrição": "Um campeão que coleta 'almas' de tropas destruídas para usar sua habilidade: invocar um exército de esqueletos.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Rei_Esqueleto",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/skeleton-king.png"
+  },
+  {
+    "nome": "Rainha Arqueira",
+    "elixir": 5,
+    "raridade": "Campeão",
+    "arena": 17,
+    "descrição": "Uma campeã que ataca rapidamente à distância. Sua habilidade a deixa invisível e aumenta sua velocidade de ataque.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Rainha_Arqueira",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/archer-queen.png"
+  },
+  {
+    "nome": "Cavaleiro Dourado",
+    "elixir": 4,
+    "raridade": "Campeão",
+    "arena": 16,
+    "descrição": "Um campeão com um cabelo impecável. Sua habilidade o faz avançar em investida, atingindo múltiplos alvos terrestres em sequência.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Cavaleiro_Dourado",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/golden-knight.png"
+  },
+  {
+    "nome": "Mineiro Bombado",
+    "elixir": 4,
+    "raridade": "Campeão",
+    "arena": 18,
+    "descrição": "Um campeão que cava um túnel e emerge com uma grande broca, deixando uma bomba para trás. Sua habilidade muda sua rota e deixa outra bomba.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Mineiro_Bombado",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/mighty-miner.png"
+  },
+  {
+    "nome": "Monge",
+    "elixir": 5,
+    "raridade": "Campeão",
+    "arena": 18,
+    "descrição": "Um campeão que desfere um combo de três golpes, empurrando o inimigo no final. Sua habilidade reflete projéteis inimigos.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Monge",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/monk.png"
+  },
+  {
+    "nome": "Fênix",
+    "elixir": 4,
+    "raridade": "Lendária",
+    "arena": 12,
+    "descrição": "Uma tropa voadora que, ao ser derrotada, renasce de um ovo se ele não for destruído a tempo.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/F%C3%AAnix",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/phoenix.png"
+  },
+  {
+    "nome": "Gelo",
+    "elixir": 4,
+    "raridade": "Épica",
+    "arena": 8,
+    "descrição": "Congela tropas e construções, deixando-as incapazes de se mover ou atacar. 'Fica frio aí!'",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Gelo",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/freeze.png"
+  },
+  {
+    "nome": "Pequeno Príncipe",
+    "elixir": 3,
+    "raridade": "Campeão",
+    "arena": 11,
+    "descrição": "Um campeão que atira com sua besta e aumenta a velocidade de ataque. Sua habilidade invoca a Guardiã, uma poderosa guarda-costas.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Pequeno_Pr%C3%ADncipe",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/little-prince.png"
+  },
+  {
+    "nome": "Barril de Bárbaro",
+    "elixir": 2,
+    "raridade": "Épica",
+    "arena": 9,
+    "descrição": "Rola pela arena causando dano e, ao final, libera um Bárbaro pronto para a briga.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Barril_de_B%C3%A1rbaro",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/barbarian-barrel.png"
+  },
+  {
+    "nome": "Barril de Esqueletos",
+    "elixir": 3,
+    "raridade": "Comum",
+    "arena": 6,
+    "descrição": "É um barril, mas com esqueletos. Quando o balão estoura, um monte de esqueletos aparece. Surpresa!",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Barril_de_Esqueletos",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/skeleton-barrel.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/skeleton-barrel-ev1.png"
+  },
+  {
+    "nome": "Barril de Goblins",
+    "elixir": 3,
+    "raridade": "Épica",
+    "arena": 1,
+    "descrição": "Lança um barril em qualquer lugar da arena, liberando três Goblins. Surpresa!",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Barril_de_Goblins",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/goblin-barrel.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/goblin-barrel-ev1.png"
+  },
+  {
+    "nome": "Fúria",
+    "elixir": 2,
+    "raridade": "Épica",
+    "arena": 3,
+    "descrição": "Aumenta a velocidade de movimento e de ataque das tropas aliadas dentro da sua área de efeito. Hora de acelerar!",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/F%C3%BAria",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/rage.png"
+  },
+  {
+    "nome": "Bola de Neve Gigante",
+    "elixir": 2,
+    "raridade": "Comum",
+    "arena": 8,
+    "descrição": "Uma bola de neve gigante que rola, causando dano, empurrando e aplicando lentidão nas tropas inimigas.",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Bola_de_Neve_Gigante",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/giant-snowball.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/giant-snowball-ev1.png"
+  },
+  {
+    "nome": "Tornado",
+    "elixir": 3,
+    "raridade": "Épica",
+    "arena": 15,
+    "descrição": "Puxa as tropas inimigas para o centro do vórtice, causando dano ao longo do tempo. Não afeta construções.",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/tornado.png",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Tornado"
+  },
+  {
+    "nome": "Clone",
+    "elixir": 3,
+    "raridade": "Épica",
+    "arena": 10,
+    "descrição": "Duplica todas as tropas aliadas na área-alvo. Os clones são frágeis, mas têm o mesmo poder de ataque.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Clone",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/clone.png"
+  },
+  {
+    "nome": "Veneno",
+    "elixir": 4,
+    "raridade": "Épica",
+    "arena": 5,
+    "descrição": "Cobre uma área com uma toxina letal, causando dano contínuo a tropas e construções e aplicando lentidão.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Veneno",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/poison.png"
+  },
+  {
+    "nome": "Espelho",
+    "elixir": 1,
+    "raridade": "Épica",
+    "arena": 12,
+    "descrição": "Repete a última carta que você jogou por +1 de Elixir. Uma carta cheia de surpresas.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Espelho",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/mirror.png"
+  },
+  {
+    "nome": "Entrega Real",
+    "elixir": 2,
+    "raridade": "Comum",
+    "arena": 14,
+    "descrição": "Lança uma caixa que causa dano ao aterrissar e libera um Recruta Real. Uma entrega especial para seus inimigos.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Entrega_Real",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/royal-delivery.png"
+  },
+  {
+    "nome": "Princesa",
+    "elixir": 3,
+    "raridade": "Lendária",
+    "arena": 11,
+    "descrição": "Ataca de muito longe com suas flechas de fogo. Se a torre inimiga a ignorar, ela causará um grande estrago.",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/princess.png",
+    "evolucao": false,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Princesa"
+  },
+  {
+    "nome": "Broca de Goblins",
+    "elixir": 4,
+    "raridade": "Épica",
+    "arena": 13,
+    "descrição": "A Broca viaja pelo subsolo e gera Goblins na posição do inimigo. Uma surpresa desagradável que vem de baixo!",
+    "evolucao": true,
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Broca_de_Goblins",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/goblin-drill.png",
+    "imagem_evolucao": "https://cdn.royaleapi.com/static/img/cards-150/goblin-drill-ev1.png"
+  },
+  {
+    "nome": "Coletor de Elixir",
+    "elixir": 6,
+    "raridade": "Rara",
+    "arena": 6,
+    "descrição": "Você quer mais Elixir? É só pedir. Gera Elixir ao longo do tempo, dando uma vantagem econômica.",
+    "link": "https://clashroyale.fandom.com/pt-br/wiki/Coletor_de_Elixir",
+    "imagem": "https://cdn.royaleapi.com/static/img/cards-150/elixir-collector.png"
+  }
+]

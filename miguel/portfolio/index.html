@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Miguel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Cabeçalho com Logo Animado -->
+    <header>
+        <div class="logo">&lt;DevFullStack /&gt;</div>
+    </header>
+
+    <!-- Secção Hero com Texto Animado -->
+    <section class="hero">
+        <h1>Olá, eu sou o Miguel<br>
+            <!-- A classe 'highlight' não é necessária se o CSS aponta para .hero span, 
+                 mas o span é obrigatório para a animação -->
+            <span>devfullstack</span>
+        </h1>
+        <p>Bem-vindo ao meu portfólio de projetos.</p>
+    </section>
+
+    <!-- Grelha de Projetos -->
+    <section class="container">
+        <h2 class="section-title">Meus Projetos GitHub</h2>
+        <div class="grid">
+            <p style="text-align: center; color: #94a3b8;">A carregar projetos...</p>
+        </div>
+    </section>
+
+    <!-- Secção de Contacto -->
+    <section class="container contact-section">
+        <h2 class="section-title">Contacto</h2>
+        <p class="contact-intro">Tens alguma pergunta ou queres trabalhar comigo? Envia uma mensagem!</p>
+        <form action="https://formsubmit.co/miguelmoraisaraujo2011@gmail.com" method="POST" class="contact-form">
+            <input type="text" name="name" placeholder="Teu Nome" required>
+            <input type="email" name="email" placeholder="Teu Email" required>
+            <textarea name="message" placeholder="Escreve a tua mensagem aqui..." rows="5" required></textarea>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+        
+        <!-- Botão para Área Secreta -->
+        <div style="text-align: center; margin-top: 3rem;">
+            <button id="btn-secret" class="btn" style="background: var(--card-bg); border: 1px solid var(--primary);">Password</button>
+        </div>
+    </section>
+
+    <!-- Área Secreta (TradingView) -->
+    <section id="secret-area" class="container hidden">
+        <h2 class="section-title">IA Trading - Paper Trading</h2>
+        <div class="tradingview-widget-container" id="tradingview_chart">
+            <!-- O gráfico será carregado aqui via JavaScript -->
+        </div>
+
+        <!-- Interface do Bot de Trading -->
+        <div class="bot-interface">
+            <div class="bot-controls">
+                <button id="btn-start-bot" class="btn">Iniciar Bot IA</button>
+                <div class="bot-stats">
+                    <span>Saldo: <span id="bot-balance">$10,000.00</span></span>
+                    <span>Lucro: <span id="bot-profit" style="color: #4ade80;">$0.00</span></span>
+                    <span id="btc-price" style="margin-left: 1rem; color: #fbbf24;">BTC: A aguardar...</span>
+                </div>
+            </div>
+            <div id="bot-logs" class="bot-console">
+                <p>> Sistema pronto. Aguardando comando...</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

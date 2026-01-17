@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash Royale - Cartas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+<div class="titulo-container">
+    <h1>Enciclopédia de Cartas - Clash Royale</h1>
+    <p id="card-count"></p>
+</div>
+<div class="controles-busca">
+    <div class="campo-busca">
+        <input type="text" id="input-busca" placeholder="Digite o nome de uma carta">
+        <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+    </div>
+    <div class="filtros">
+        <select id="filtro-raridade" onchange="iniciarBusca()">
+            <option value="todas">Todas as Raridades</option>
+            <option value="herois">Heróis</option>
+            <option value="Comum">Comum</option>
+            <option value="Rara">Rara</option>
+            <option value="Épica">Épica</option>
+            <option value="Lendária">Lendária</option>
+            <option value="Campeão">Campeão</option>
+        </select>
+        <select id="filtro-elixir" onchange="iniciarBusca()">
+            <option value="todos">Elixir: Todos</option>
+            <script>for(let i=1; i<=10; i++) document.write(`<option value="${i}">${i} de Elixir</option>`);</script>
+        </select>
+        <select id="filtro-arena" onchange="iniciarBusca()">
+            <option value="todas">Arena: Todas</option>
+            <script>for(let i=0; i<=23; i++) document.write(`<option value="${i}">Arena ${i}</option>`);</script>
+        </select>
+        <div class="filtro-evolucao">
+            <input type="checkbox" id="filtro-evolucao" onchange="iniciarBusca()">
+            <label for="filtro-evolucao">Apenas Evoluções</label>
+        </div>
+    </div>
+</div>
+
+    </header>
+    <main>
+        <section class="card-container">
+         <!--
+            <article>
+                <h2>JavaScript</h2>
+                <p>
+                    JavaScript é uma linguagem de programação interpretada de alto nível, caracterizada como dinâmica, fracamente tipada e multiparadigma.
+                    Juntamente com <strong>HTML e CSS</strong>, é uma das três principais tecnologias da World Wide Web.
+                </p>
+                <a href="#">Leia mais</a>
+            </article>
+            <article>
+                <h2>phyton</h2>
+                <p>
+                    JavaScript é uma linguagem de programação interpretada de alto nível, caracterizada como dinâmica, fracamente tipada e multiparadigma.
+                    Juntamente com <strong>HTML e CSS</strong>, é uma das três principais tecnologias da World Wide Web.
+                </p>
+                <a href="#">Leia mais</a>
+                -->
+            </article>
+        </section>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>

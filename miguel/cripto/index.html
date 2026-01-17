@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CriptoTracker Portugal</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg-color: #1a1a1a;
+            --card-bg: #2d2d2d;
+            --text-color: #e0e0e0;
+            --accent-color: #00ff88;
+            --secondary-text: #a0a0a0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+        }
+
+        /* Tabs Navigation */
+        .tabs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .tab-btn {
+            background-color: #333;
+            color: #888;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .tab-btn.active {
+            background-color: var(--accent-color);
+            color: #000;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: var(--accent-color);
+        }
+
+        .search-box {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        input {
+            flex: 1;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #444;
+            background-color: var(--card-bg);
+            color: white;
+            font-size: 1rem;
+            min-width: 200px;
+        }
+
+        button {
+            padding: 12px 24px;
+            border-radius: 8px;
+            border: none;
+            background-color: var(--accent-color);
+            color: #000;
+            font-weight: bold;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        .cards-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .crypto-card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .crypto-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .price-info h2 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        .coin-name {
+            color: var(--secondary-text);
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            text-transform: capitalize;
+        }
+
+        .chart-container {
+            position: relative;
+            height: 300px;
+            width: 100%;
+        }
+
+        .analysis-container {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #222;
+            border-radius: 12px;
+            border: 1px solid #333;
+        }
+
+        .analysis-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            text-align: center;
+        }
+
+        .analysis-label {
+            font-size: 0.8rem;
+            color: #888;
+            margin-bottom: 4px;
+        }
+
+        .analysis-value {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        .signal-buy { color: #00ff88; }
+        .signal-sell { color: #ff4444; }
+        .signal-neutral { color: #ffbb00; }
+
+        .trade-btn {
+            width: 100%;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: transparent;
+            color: var(--accent-color);
+            border: 1px solid var(--accent-color);
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .trade-btn:hover {
+            background-color: var(--accent-color);
+            color: #000;
+        }
+
+        .portfolio-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .stat-card {
+            background-color: var(--card-bg);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .stat-value { font-size: 1.5rem; font-weight: bold; color: var(--accent-color); }
+        .stat-label { color: #888; font-size: 0.9rem; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #444;
+        }
+
+        th { background-color: #333; color: var(--accent-color); }
+
+        /* Modal */
+        .modal-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.8);
+            display: flex; justify-content: center; align-items: center;
+            z-index: 1000;
+        }
+
+        .modal-content {
+            background: #222;
+            padding: 30px;
+            border-radius: 16px;
+            width: 90%;
+            max-width: 400px;
+            border: 1px solid #444;
+        }
+
+        .modal-title { font-size: 1.5rem; margin-bottom: 20px; color: white; }
+        
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; color: #aaa; }
+        .form-group input { width: 100%; box-sizing: border-box; }
+
+        .modal-actions { display: flex; gap: 10px; margin-top: 20px; }
+        .btn-cancel { background-color: #ff4444; color: white; border: none; }
+
+        /* AI Analysis Box */
+        .ai-box {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border: 1px solid var(--accent-color);
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            position: relative;
+        }
+        
+        .ai-header {
+            display: flex; align-items: center; gap: 10px; margin-bottom: 15px;
+            color: var(--accent-color); font-weight: bold;
+        }
+
+        .ai-content {
+            font-family: 'Courier New', monospace;
+            line-height: 1.6;
+        }
+
+        /* Utility class - deve ser uma das últimas para garantir que se sobrepõe */
+        .hidden { display: none; }
+
+        .bot-active {
+            border: 1px solid var(--accent-color) !important;
+            box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+            background-color: rgba(0, 255, 136, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>CriptoTracker 🇵🇹</h1>
+            <p>Preços em tempo real e histórico</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab(this, 'market')">Mercado & Gráficos</button>
+            <button class="tab-btn" onclick="switchTab(this, 'portfolio')">Carteira & Trade</button>
+        </div>
+
+        <!-- SECÇÃO MERCADO -->
+        <div id="marketSection">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Pesquisar criptomoeda (ex: bitcoin)..." value="bitcoin">
+                <button onclick="searchCrypto()">Pesquisar</button>
+                <button onclick="getTop5Expensive()" style="margin-left: 10px; background-color: #444; color: white;">Top 5</button>
+                <button onclick="getETFs()" style="margin-left: 10px; background-color: #444; color: white;">ETFs</button>
+            </div>
+
+            <div id="cardsContainer" class="cards-container">
+                <!-- Cards injetados via JS -->
+            </div>
+        </div>
+
+        <!-- SECÇÃO CARTEIRA -->
+        <div id="portfolioSection" class="hidden">
+            <div class="stat-card" id="botControlPanel" style="margin-bottom: 20px; text-align: left;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <h3 style="margin: 0; color: var(--accent-color);">🤖 Bot de Trading Autónomo</h3>
+                        <p style="margin: 5px 0; font-size: 0.9rem; color: #888;">O bot analisa o mercado, negoceia e aprende com os resultados.</p>
+                    </div>
+                    <button id="btnToggleBot" onclick="toggleBot()" style="background-color: #444; color: white;">ATIVAR BOT</button>
+                </div>
+                <div id="botStats" class="hidden" style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #444; font-size: 0.9rem;">
+                    <div><strong>Estado:</strong> <span id="botStatus">Parado</span></div>
+                    <div style="margin-top:5px"><strong>Cérebro (Aprendizagem):</strong> Compra se RSI &lt; <span id="botBuyRsi" style="color:#00ff88">30</span> | Venda se RSI &gt; <span id="botSellRsi" style="color:#ff4444">70</span></div>
+                    <div style="margin-top:5px"><strong>Score:</strong> <span style="color:#00ff88" id="botWins">0</span> Vitórias / <span style="color:#ff4444" id="botLosses">0</span> Derrotas</div>
+                </div>
+            </div>
+
+            <div class="portfolio-stats">
+                <div class="stat-card">
+                    <div class="stat-label">Saldo Disponível (EUR)</div>
+                    <div class="stat-value" id="balanceDisplay">€0,00</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Valor em Cripto (Estimado)</div>
+                    <div class="stat-value" id="holdingsValueDisplay">€0,00</div>
+                </div>
+            </div>
+
+            <h3>As tuas Posições</h3>
+            <div id="holdingsContainer">
+                <p style="text-align: center; color: #666;">Ainda não tens criptomoedas.</p>
+            </div>
+
+            <div class="ai-box">
+                <div class="ai-header">
+                    <span>🤖 IA Trade Analyst</span>
+                </div>
+                <div id="aiAnalysisContent" class="ai-content">
+                    A aguardar dados de trading para gerar análise de performance...
+                </div>
+                <button onclick="generateAIAnalysis()" style="margin-top: 15px; width: 100%;">Gerar Relatório IA</button>
+            </div>
+
+            <h3>Histórico de Trades</h3>
+            <table id="historyTable">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Tipo</th>
+                        <th>Moeda</th>
+                        <th>Preço</th>
+                        <th>Qtd</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- MODAL DE TRADE -->
+    <div id="tradeModal" class="modal-overlay hidden">
+        <!-- Conteúdo injetado via JS -->
+    </div>
+
+    <script>
+        let charts = {};
+        let currentPrices = {}; // Armazena preços atuais para cálculo de portfólio
+        let coinData = {}; // Armazena dados completos para o Bot
+        let botInterval;
+        
+        // Estado da Carteira (Paper Trading)
+        let portfolio = {
+            balance: 10000, // Começa com 10k fictícios
+            holdings: {},   // { 'bitcoin': 0.5, 'ethereum': 2 }
+            avgBuyPrices: {}, // Preço médio de compra para calcular lucro real
+            history: [],    // Registo de trades
+            botConfig: {    // Configuração do Bot
+                active: false,
+                buyRsi: 30,
+                sellRsi: 70,
+                wins: 0,
+                losses: 0
+            }
+        };
+
+        // Formatação de moeda para Portugal
+        const currencyFormatter = new Intl.NumberFormat('pt-PT', {
+            style: 'currency',
+            currency: 'EUR'
+        });
+
+        // --- SISTEMA DE CARTEIRA E TRADE ---
+
+        function loadPortfolio() {
+            const saved = localStorage.getItem('cryptoPortfolio');
+            if (saved) {
+                portfolio = JSON.parse(saved);
+                // Garantir que existe config do bot se for um save antigo
+                if (!portfolio.botConfig) {
+                    portfolio.botConfig = { active: false, buyRsi: 45, sellRsi: 55, wins: 0, losses: 0 };
+                }
+                if (!portfolio.avgBuyPrices) portfolio.avgBuyPrices = {};
+            }
+            // Restaurar estado do bot
+            if (portfolio.botConfig.active) {
+                toggleBot(true); // Forçar ativação visual sem inverter
+            }
+            updatePortfolioUI();
+        }
+
+        function savePortfolio() {
+            localStorage.setItem('cryptoPortfolio', JSON.stringify(portfolio));
+            updatePortfolioUI();
+        }
+
+        function updatePortfolioUI() {
+            document.getElementById('balanceDisplay').innerText = currencyFormatter.format(portfolio.balance);
+            
+            // Atualizar UI do Bot
+            document.getElementById('botBuyRsi').innerText = portfolio.botConfig.buyRsi.toFixed(1);
+            document.getElementById('botSellRsi').innerText = portfolio.botConfig.sellRsi.toFixed(1);
+            document.getElementById('botWins').innerText = portfolio.botConfig.wins;
+            document.getElementById('botLosses').innerText = portfolio.botConfig.losses;
+            
+            // Calcular valor total das holdings (baseado nos preços atuais carregados)
+            let holdingsValue = 0;
+            Object.keys(portfolio.holdings).forEach(id => {
+                const price = currentPrices[id] || 0;
+                holdingsValue += portfolio.holdings[id] * price;
+            });
+            document.getElementById('holdingsValueDisplay').innerText = currencyFormatter.format(holdingsValue);
+
+            // Atualizar tabela de histórico
+            const tbody = document.querySelector('#historyTable tbody');
+            tbody.innerHTML = '';
+            [...portfolio.history].reverse().forEach(trade => {
+                const row = `
+                    <tr>
+                        <td>${new Date(trade.date).toLocaleDateString()}</td>
+                        <td style="color: ${trade.type.includes('COMPRA') ? '#00ff88' : '#ff4444'}">${trade.type}</td>
+                        <td>${trade.symbol}</td>
+                        <td>${currencyFormatter.format(trade.price)}</td>
+                        <td>${trade.amount}</td>
+                        <td>${currencyFormatter.format(trade.total)}</td>
+                    </tr>
+                `;
+                tbody.insertAdjacentHTML('beforeend', row);
+            });
+
+            // Atualizar lista de holdings
+            const holdingsContainer = document.getElementById('holdingsContainer');
+            const keys = Object.keys(portfolio.holdings);
+            if (keys.length === 0) {
+                holdingsContainer.innerHTML = '<p style="text-align: center; color: #666;">Ainda não tens criptomoedas.</p>';
+            } else {
+                let html = '<table><thead><tr><th>Moeda</th><th>Qtd</th></tr></thead><tbody>';
+                keys.forEach(key => {
+                    if(portfolio.holdings[key] > 0) {
+                        html += `<tr><td>${key.toUpperCase()}</td><td>${portfolio.holdings[key]}</td></tr>`;
+                    }
+                });
+                html += '</tbody></table>';
+                holdingsContainer.innerHTML = html;
+            }
+        }
+
+        // --- LÓGICA DO BOT IA ---
+        function toggleBot(forceState = null) {
+            const btn = document.getElementById('btnToggleBot');
+            const stats = document.getElementById('botStats');
+            const panel = document.getElementById('botControlPanel');
+            
+            // Se forceState for true, apenas restaura visualmente. Se null, inverte.
+            if (forceState === null) {
+                portfolio.botConfig.active = !portfolio.botConfig.active;
+                savePortfolio();
+            }
+
+            if (portfolio.botConfig.active) {
+                btn.innerText = "PARAR BOT";
+                btn.style.backgroundColor = "#ff4444";
+                stats.classList.remove('hidden');
+                panel.classList.add('bot-active');
+                
+                // Boost inicial para garantir que começa a negociar rapidamente
+                if (portfolio.botConfig.buyRsi < 40) portfolio.botConfig.buyRsi = 45;
+                if (portfolio.botConfig.sellRsi > 60) portfolio.botConfig.sellRsi = 55;
+
+                if (!botInterval) botInterval = setInterval(botLoop, 1000); // Executa a cada 1s (Muito mais rápido)
+            } else {
+                btn.innerText = "ATIVAR BOT";
+                btn.style.backgroundColor = "#444";
+                stats.classList.add('hidden');
+                panel.classList.remove('bot-active');
+                clearInterval(botInterval);
+                botInterval = null;
+            }
+        }
+
+        function botLoop() {
+            const statusEl = document.getElementById('botStatus');
+            const coinCount = Object.keys(coinData).length;
+            
+            if (coinCount === 0) {
+                statusEl.innerText = "Sem dados. Pesquise moedas na aba Mercado.";
+                return;
+            }
+
+            statusEl.innerText = `A analisar ${coinCount} moedas em tempo real...`;
+
+            for (let id in coinData) {
+                const coin = coinData[id];
+                const analysis = calculateAnalysis(coin.prices);
+                if (!analysis) continue;
+
+                const price = currentPrices[id];
+                const rsi = analysis.rsi;
+                
+                // Lógica de Compra (RSI Baixo = Barato)
+                if (rsi < portfolio.botConfig.buyRsi && portfolio.balance > 50) {
+                    const investAmount = Math.min(portfolio.balance, 1000); // Investe até 1000€
+                    const amount = investAmount / price;
+                    executeTrade(id, coin.symbol, price, amount, 'COMPRA (BOT)');
+                    statusEl.innerText = `🤖 Bot comprou ${coin.symbol}!`;
+                }
+                // Lógica de Venda (RSI Alto = Caro)
+                else if (rsi > portfolio.botConfig.sellRsi && portfolio.holdings[id] > 0) {
+                    const amount = portfolio.holdings[id];
+                    executeTrade(id, coin.symbol, price, amount, 'VENDA (BOT)');
+                    
+                    // APRENDIZAGEM: Verificar se houve lucro real
+                    const avgBuyPrice = portfolio.avgBuyPrices[id] || 0;
+                    // Se o preço de venda for maior que o preço médio de compra, é lucro.
+                    const isWin = price > avgBuyPrice; 
+                    
+                    if (isWin) {
+                        portfolio.botConfig.wins++;
+                        // Recompensa: Fica mais confiante (Aumenta frequência de trade)
+                        portfolio.botConfig.buyRsi = Math.min(55, portfolio.botConfig.buyRsi + 1); 
+                        portfolio.botConfig.sellRsi = Math.max(45, portfolio.botConfig.sellRsi - 1);
+                        statusEl.innerText = `🤖 Bot vendeu ${coin.symbol} com Lucro! (Aumentando agressividade)`;
+                    } else {
+                        portfolio.botConfig.losses++;
+                        // Punição/Aprendizagem: Ajusta thresholds para ser mais exigente
+                        portfolio.botConfig.buyRsi = Math.max(5, portfolio.botConfig.buyRsi - 2); // Compra só se estiver ainda mais barato
+                        portfolio.botConfig.sellRsi = Math.min(95, portfolio.botConfig.sellRsi + 2); // Vende só se subir mais
+                        statusEl.innerText = `🤖 Bot vendeu ${coin.symbol} com Prejuízo (Ajustando Cérebro...)`;
+                    }
+                    savePortfolio();
+                }
+            }
+        }
+
+        function openTradeModal(id, name, symbol, currentPrice) {
+            const modal = document.getElementById('tradeModal');
+            const maxBuy = portfolio.balance / currentPrice;
+            const currentHolding = portfolio.holdings[id] || 0;
+
+            modal.innerHTML = `
+                <div class="modal-content">
+                    <div class="modal-title">Negociar ${name}</div>
+                    <div class="form-group">
+                        <label>Preço Atual: <span style="color:white">${currencyFormatter.format(currentPrice)}</span></label>
+                    </div>
+                    <div class="form-group">
+                        <label>Tipo de Ordem</label>
+                        <select id="tradeType" style="width:100%; padding:10px; background:#333; color:white; border:1px solid #555; border-radius:5px;">
+                            <option value="BUY">COMPRAR (Max: ${maxBuy.toFixed(6)})</option>
+                            <option value="SELL">VENDER (Tens: ${currentHolding})</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Quantidade</label>
+                        <input type="number" id="tradeAmount" step="0.000001" placeholder="0.00" style="padding:10px; background:#333; color:white; border:1px solid #555; border-radius:5px;">
+                    </div>
+                    <div class="modal-actions">
+                        <button onclick="executeTrade('${id}', '${symbol}', ${currentPrice})" style="flex:1">Confirmar</button>
+                        <button onclick="closeTradeModal()" class="btn-cancel" style="flex:1">Cancelar</button>
+                    </div>
+                </div>
+            `;
+            modal.classList.remove('hidden');
+        }
+
+        function closeTradeModal() {
+            document.getElementById('tradeModal').classList.add('hidden');
+        }
+
+        function executeTrade(id, symbol, price, amountOverride = null, typeOverride = null) {
+            const type = typeOverride || document.getElementById('tradeType').value;
+            const amount = amountOverride !== null ? amountOverride : parseFloat(document.getElementById('tradeAmount').value);
+
+            if (!amount || amount <= 0) {
+                alert('Insira uma quantidade válida.');
+                return;
+            }
+
+            const total = amount * price;
+
+            if (type === 'BUY' || type === 'COMPRA' || type === 'COMPRA (BOT)') {
+                if (total > portfolio.balance) {
+                    if (!typeOverride) alert('Saldo insuficiente!');
+                    return;
+                }
+                portfolio.balance -= total;
+                
+                // Calcular Preço Médio de Compra (Weighted Average)
+                const currentAmount = portfolio.holdings[id] || 0;
+                const currentAvg = portfolio.avgBuyPrices[id] || 0;
+                const newAvg = ((currentAmount * currentAvg) + (amount * price)) / (currentAmount + amount);
+                portfolio.avgBuyPrices[id] = newAvg;
+
+                portfolio.holdings[id] = (portfolio.holdings[id] || 0) + amount;
+                const label = typeOverride || 'COMPRA';
+                portfolio.history.push({ date: Date.now(), type: label, symbol, price, amount, total });
+                if (!typeOverride) alert(`Compra de ${amount} ${symbol} realizada com sucesso!`);
+            } else {
+                if (!portfolio.holdings[id] || portfolio.holdings[id] < amount) {
+                    if (!typeOverride) alert('Não tens moedas suficientes para vender.');
+                    return;
+                }
+                portfolio.balance += total;
+                portfolio.holdings[id] -= amount;
+                
+                // Se vendeu tudo, limpa o preço médio
+                if (portfolio.holdings[id] <= 0.0000001) delete portfolio.avgBuyPrices[id];
+
+                const label = typeOverride || 'VENDA';
+                portfolio.history.push({ date: Date.now(), type: label, symbol, price, amount, total });
+                if (!typeOverride) alert(`Venda de ${amount} ${symbol} realizada com sucesso!`);
+            }
+
+            savePortfolio();
+            if (!typeOverride) closeTradeModal();
+        }
+
+        // --- IA ANALISTA ---
+        function generateAIAnalysis() {
+            const history = portfolio.history;
+            const contentDiv = document.getElementById('aiAnalysisContent');
+            
+            if (history.length === 0) {
+                contentDiv.innerHTML = "A IA (Modelo v2.4) está pronta. Faz o teu primeiro trade para iniciar a análise comportamental.";
+                return;
+            }
+
+            let buyCount = history.filter(h => h.type.includes('COMPRA')).length;
+            let sellCount = history.filter(h => h.type.includes('VENDA')).length;
+            let totalVolume = history.reduce((acc, h) => acc + h.total, 0);
+            
+            // Lógica simples de "IA"
+            let analysis = `<strong>🧠 ANÁLISE NEURAL (Paper Trading):</strong><br>`;
+            analysis += `• Volume Processado: ${currencyFormatter.format(totalVolume)}<br>`;
+            analysis += `• Atividade: ${buyCount} Compras / ${sellCount} Vendas<br>`;
+            
+            analysis += `<br><strong>PADRÕES DETETADOS:</strong><br>`;
+            if (portfolio.balance < 2000) {
+                analysis += "⚠️ <strong>Risco de Liquidez:</strong> O modelo detetou saldo baixo (<20%). A IA recomenda 'Cash Preservation' para aproveitar quedas futuras.<br>";
+            } else if (buyCount > sellCount * 2) {
+                analysis += " <strong>Viés de Alta (Bullish):</strong> O teu padrão indica acumulação agressiva. O algoritmo sugere verificar o RSI antes de novas entradas para evitar comprar no topo.<br>";
+            } else if (sellCount > buyCount) {
+                analysis += "🐻 <strong>Comportamento Defensivo:</strong> Estás a realizar lucros rapidamente. O modelo aprova esta estratégia em mercados voláteis.<br>";
+            } else {
+                analysis += "⚖️ <strong>Trader Equilibrado:</strong> O rácio compra/venda está saudável. O algoritmo prevê sustentabilidade a longo prazo.<br>";
+            }
+
+            // Dica "Aprendida"
+            const tips = [
+                "💡 <em>Insight:</em> Em paper trading, tenta arriscar mais para testar limites, já que o capital não é real.",
+                "💡 <em>Insight:</em> O RSI acima de 70 indicou reversão em 68% dos casos analisados recentemente.",
+                "💡 <em>Insight:</em> Diversificar em pelo menos 3 ativos reduz a volatilidade da carteira em 40%."
+            ];
+            analysis += `<br>${tips[Math.floor(Math.random() * tips.length)]}`;
+
+            contentDiv.innerHTML = analysis;
+        }
+
+        function clearContainer() {
+            const container = document.getElementById('cardsContainer');
+            container.innerHTML = '';
+            Object.values(charts).forEach(chart => chart.destroy());
+            charts = {};
+        }
+
+        async function searchCrypto() {
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            if (!query) return;
+
+            try {
+                // 1. Pesquisar o ID da moeda (a API precisa do ID, não apenas do nome)
+                const searchRes = await fetch(`https://api.coingecko.com/api/v3/search?query=${query}`);
+                const searchData = await searchRes.json();
+
+                if (searchData.coins.length === 0) {
+                    alert('Criptomoeda não encontrada.');
+                    return;
+                }
+
+                const coinId = searchData.coins[0].id;
+
+                // 2. Obter dados completos (preço + sparkline) numa única chamada
+                const res = await fetch(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=eur&ids=${coinId}&sparkline=true`);
+                const data = await res.json();
+
+                if (data.length === 0) {
+                    alert('Erro ao carregar dados da moeda.');
+                    return;
+                }
+
+                const coin = data[0];
+                let prices = [];
+                
+                if(coin.sparkline_in_7d && coin.sparkline_in_7d.price) {
+                    const now = Date.now();
+                    const totalPoints = coin.sparkline_in_7d.price.length;
+                    prices = coin.sparkline_in_7d.price.map((p, i) => {
+                        const time = now - (totalPoints - 1 - i) * 3600 * 1000; 
+                        return [time, p];
+                    });
+                }
+
+                clearContainer();
+                addCard(coin.id, coin.name, coin.symbol.toUpperCase(), coin.current_price, prices);
+
+            } catch (error) {
+                console.error('Erro:', error);
+                alert('Erro ao obter dados. A API pode estar sobrecarregada. Tente novamente em alguns segundos.');
+            }
+        }
+
+        async function getTop5Expensive() {
+            try {
+                const res = await fetch('https://api.coingecko.com/api/v3/coins/markets?vs_currency=eur&order=market_cap_desc&per_page=100&page=1&sparkline=true');
+                const data = await res.json();
+                const sortedData = data.sort((a, b) => b.current_price - a.current_price).slice(0, 5);
+                clearContainer();
+                sortedData.forEach(coin => {
+                    let prices = [];
+                    if(coin.sparkline_in_7d && coin.sparkline_in_7d.price) {
+                        const now = Date.now();
+                        const totalPoints = coin.sparkline_in_7d.price.length;
+                        prices = coin.sparkline_in_7d.price.map((p, i) => {
+                            const time = now - (totalPoints - 1 - i) * 3600 * 1000; 
+                            return [time, p];
+                        });
+                    }
+                    addCard(coin.id, coin.name, coin.symbol.toUpperCase(), coin.current_price, prices);
+                });
+            } catch (error) {
+                console.error('Erro:', error);
+                alert('Erro ao obter Top 5 mais caras.');
+            }
+        }
+
+        async function getETFs() {
+            try {
+                const res = await fetch('https://api.coingecko.com/api/v3/coins/markets?vs_currency=eur&category=spot-bitcoin-etfs&order=market_cap_desc&per_page=10&sparkline=true');
+                const data = await res.json();
+                if (data.length === 0) { alert('Nenhum ETF encontrado no momento.'); return; }
+                clearContainer();
+                data.forEach(coin => {
+                    let prices = [];
+                    if(coin.sparkline_in_7d && coin.sparkline_in_7d.price) {
+                        const now = Date.now();
+                        const totalPoints = coin.sparkline_in_7d.price.length;
+                        prices = coin.sparkline_in_7d.price.map((p, i) => {
+                            const time = now - (totalPoints - 1 - i) * 3600 * 1000; 
+                            return [time, p];
+                        });
+                    }
+                    addCard(coin.id, coin.name, coin.symbol.toUpperCase(), coin.current_price, prices);
+                });
+            } catch (error) {
+                console.error('Erro:', error);
+                alert('Erro ao obter ETFs. Tente novamente mais tarde.');
+            }
+        }
+
+        function calculateAnalysis(priceData) {
+            const prices = priceData.map(p => p[1]);
+            if (prices.length < 20) return null;
+            const period = 14;
+            let gains = 0, losses = 0;
+            for (let i = 1; i <= period; i++) {
+                const change = prices[i] - prices[i - 1];
+                if (change > 0) gains += change;
+                else losses += Math.abs(change);
+            }
+            let avgGain = gains / period;
+            let avgLoss = losses / period;
+            for (let i = period + 1; i < prices.length; i++) {
+                const change = prices[i] - prices[i - 1];
+                const gain = change > 0 ? change : 0;
+                const loss = change < 0 ? Math.abs(change) : 0;
+                avgGain = (avgGain * 13 + gain) / 14;
+                avgLoss = (avgLoss * 13 + loss) / 14;
+            }
+            const rs = avgLoss === 0 ? 100 : avgGain / avgLoss;
+            const rsi = 100 - (100 / (1 + rs));
+            const smaPeriod = 24;
+            const smaSlice = prices.slice(-smaPeriod);
+            const sma = smaSlice.reduce((a, b) => a + b, 0) / smaSlice.length;
+            return { rsi, sma };
+        }
+
+        function switchTab(clickedButton, tabName) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            clickedButton.classList.add('active');
+            document.getElementById('marketSection').classList.toggle('hidden', tabName !== 'market');
+            document.getElementById('portfolioSection').classList.toggle('hidden', tabName !== 'portfolio');
+            if(tabName === 'portfolio') updatePortfolioUI();
+        }
+
+        function addCard(id, name, symbol, price, prices) {
+            const container = document.getElementById('cardsContainer');
+            const canvasId = `chart-${id}`;
+            currentPrices[id] = price; 
+            coinData[id] = { name, symbol, prices }; // Guardar dados para o Bot
+            const analysis = calculateAnalysis(prices);
+            let analysisHtml = '';
+            if (analysis) {
+                const rsiVal = analysis.rsi.toFixed(1);
+                const currentPrice = prices[prices.length - 1][1];
+                const trend = currentPrice > analysis.sma ? 'Alta ↗' : 'Baixa ↘';
+                const trendClass = currentPrice > analysis.sma ? 'signal-buy' : 'signal-sell';
+                let signal = 'NEUTRO';
+                let signalClass = 'signal-neutral';
+                if (analysis.rsi < 30) { signal = 'COMPRAR'; signalClass = 'signal-buy'; }
+                else if (analysis.rsi > 70) { signal = 'VENDER'; signalClass = 'signal-sell'; }
+                analysisHtml = `
+                    <div class="analysis-container">
+                        <div class="analysis-grid">
+                            <div>
+                                <div class="analysis-label">RSI (14)</div>
+                                <div class="analysis-value" style="color: ${analysis.rsi > 70 ? '#ff4444' : analysis.rsi < 30 ? '#00ff88' : '#e0e0e0'}">${rsiVal}</div>
+                            </div>
+                            <div>
+                                <div class="analysis-label">Tendência (24h)</div>
+                                <div class="analysis-value ${trendClass}">${trend}</div>
+                            </div>
+                            <div>
+                                <div class="analysis-label">Sinal</div>
+                                <div class="analysis-value ${signalClass}">${signal}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            const html = `
+                <div class="crypto-card">
+                    <div class="crypto-header">
+                        <div>
+                            <div class="coin-name">${name} (${symbol})</div>
+                            <div class="price-info">
+                                <h2>${currencyFormatter.format(price)}</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="${canvasId}"></canvas>
+                    </div>
+                    ${analysisHtml}
+                    <button class="trade-btn" onclick="openTradeModal('${id}', '${name}', '${symbol}', ${price})">Negociar (Paper Trade)</button>
+                </div>
+            `;
+            container.insertAdjacentHTML('beforeend', html);
+            renderChart(canvasId, prices, name);
+        }
+
+        function renderChart(canvasId, prices, label) {
+            const ctx = document.getElementById(canvasId).getContext('2d');
+            const labels = prices.map(price => {
+                const date = new Date(price[0]);
+                return date.toLocaleDateString('pt-PT', { day: '2-digit', month: '2-digit' });
+            });
+            const dataPoints = prices.map(price => price[1]);
+            charts[canvasId] = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: `Preço de ${label} (7 dias)`,
+                        data: dataPoints,
+                        borderColor: '#00ff88',
+                        backgroundColor: 'rgba(0, 255, 136, 0.1)',
+                        borderWidth: 2,
+                        pointRadius: 0,
+                        fill: true,
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { labels: { color: '#e0e0e0' } },
+                        tooltip: {
+                            mode: 'index', intersect: false,
+                            callbacks: { label: function(context) { return currencyFormatter.format(context.raw); } }
+                        }
+                    },
+                    scales: {
+                        x: { grid: { color: '#444' }, ticks: { color: '#a0a0a0', maxTicksLimit: 7 } },
+                        y: { grid: { color: '#444' }, ticks: { color: '#a0a0a0' } }
+                    },
+                    interaction: { mode: 'nearest', axis: 'x', intersect: false }
+                }
+            });
+        }
+
+        window.onload = function() {
+            loadPortfolio();
+            searchCrypto();
+        };
+    </script>
+</body>
+</html>
